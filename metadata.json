@@ -1,0 +1,6 @@
+{
+  "name": "감사사례 OX 퀴즈",
+  "description": "주요 감사 지적사례 5문제를 O·X로 풀어보고 정답과 관련 법령 해설을 바로 확인하는 실무 퀴즈 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
